@@ -5,20 +5,20 @@
 class Laraport < Formula
   desc "A terminal UI for managing Laravel apps inside Docker, locally or over SSH"
   homepage "https://laraport.app"
-  version "0.3.6"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/alexbabintsev/laraport/releases/download/v0.3.6/laraport_0.3.6_darwin_amd64.tar.gz"
-      sha256 "a77d7a27d335886b377b38f50bddb22a907e9cee8ad24796b46fbead500395cf"
+      url "https://github.com/alexbabintsev/laraport/releases/download/v0.4.0/laraport_0.4.0_darwin_amd64.tar.gz"
+      sha256 "cb328ed150482a0b9d0d50d626ee647618fc79ad0e5f698ab80164c18d0ad8e4"
 
       define_method(:install) do
         bin.install "laraport"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/alexbabintsev/laraport/releases/download/v0.3.6/laraport_0.3.6_darwin_arm64.tar.gz"
-      sha256 "3ef66af444731d4fd346808fd5ee4d420b68a0c28daa1eb1a4d93555e3887a1d"
+      url "https://github.com/alexbabintsev/laraport/releases/download/v0.4.0/laraport_0.4.0_darwin_arm64.tar.gz"
+      sha256 "699ce656aabbb7d0a42036ec26bc1647a670b326adf91ada6b7ac573f811c518"
 
       define_method(:install) do
         bin.install "laraport"
@@ -28,15 +28,15 @@ class Laraport < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alexbabintsev/laraport/releases/download/v0.3.6/laraport_0.3.6_linux_amd64.tar.gz"
-      sha256 "9acaf16223a32d4429051b8315dd33b5daddfd9fbdef3a578ec97c96c847f82c"
+      url "https://github.com/alexbabintsev/laraport/releases/download/v0.4.0/laraport_0.4.0_linux_amd64.tar.gz"
+      sha256 "5aa913bcf3347f68eef1dd7a6b9a837f5310c5760849b71cfab22f4b6eec8888"
       define_method(:install) do
         bin.install "laraport"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alexbabintsev/laraport/releases/download/v0.3.6/laraport_0.3.6_linux_arm64.tar.gz"
-      sha256 "4cb62b24068d418992b21a37aad1496bd63eb1b1553d6da7b73f5abcfb754813"
+      url "https://github.com/alexbabintsev/laraport/releases/download/v0.4.0/laraport_0.4.0_linux_arm64.tar.gz"
+      sha256 "215c945b3dcf05b2fe9812f5db927c2008a8fcd22c3950a6b6e112635e8e57e0"
       define_method(:install) do
         bin.install "laraport"
       end

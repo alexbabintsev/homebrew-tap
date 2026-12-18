@@ -5,13 +5,13 @@
 class Udeck < Formula
   desc "Headless daemon for the Ulanzi D200 stream deck"
   homepage "https://github.com/alexbabintsev/udeck"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://github.com/alexbabintsev/udeck/releases/download/v0.3.0/udeck_0.3.0_darwin_amd64.tar.gz"
-    sha256 "e75006b195212bc36ea23ff5f37538ff05454fe0b24642f8c00bc4e8c908ccf7"
+    url "https://github.com/alexbabintsev/udeck/releases/download/v0.3.1/udeck_0.3.1_darwin_amd64.tar.gz"
+    sha256 "be5aed2e1e725267bb7a4bee1153bb8d90e68a57fc38165ba4a70c05970becd8"
 
     define_method(:install) do
       bin.install "udeck"
@@ -19,8 +19,8 @@ class Udeck < Formula
     end
   end
   if Hardware::CPU.arm?
-    url "https://github.com/alexbabintsev/udeck/releases/download/v0.3.0/udeck_0.3.0_darwin_arm64.tar.gz"
-    sha256 "ef88902c2a3319498ff5802fd9ec0d51edca9bf2af0eef33f0957d236447217b"
+    url "https://github.com/alexbabintsev/udeck/releases/download/v0.3.1/udeck_0.3.1_darwin_arm64.tar.gz"
+    sha256 "80f53fca3816e9fc2a492cbc5a4de4cfe9d3810892cefd95e971cb88489a085a"
 
     define_method(:install) do
       bin.install "udeck"
